@@ -75,4 +75,5 @@ export const impresorasApi = makeApi('/api/activos/impresoras', (r) => ({
   conexion:    r.conexion ?? '',
   fecha:       r.fecha ?? '',
   responsable: r.responsable ?? '',
+  comentario:  r.comentario ?? '',
 }))

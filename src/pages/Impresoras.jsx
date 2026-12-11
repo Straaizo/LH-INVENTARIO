@@ -6,6 +6,7 @@ import { listarSucursales } from '../services/catalogosApi'
 
 const COLUMNAS = [
   { key: 'impresora',   label: 'Impresora',   truncate: true },
+  { key: 'comentario',  label: 'Comentario',  truncate: true },
   { key: 'conexion',    label: 'Conexión' },
   { key: 'sucursal',    label: 'Sucursal',    truncate: true },
   { key: 'responsable', label: 'Responsable', truncate: true },
@@ -19,6 +20,7 @@ const CAMPOS_BASE = [
   { key: 'sucursal',    label: 'Sucursal' },
   { key: 'fecha',       label: 'Fecha' },
   { key: 'responsable', label: 'Responsable', fullWidth: true },
+  { key: 'comentario',  label: 'Comentario',  fullWidth: true, opcional: true },
   {
     key: 'estado', label: 'Estado',
     opciones: [
@@ -32,7 +34,7 @@ const CAMPOS_BASE = [
 
 const PASOS = [
   { titulo: 'Datos de la impresora', campos: ['impresora', 'conexion', 'sucursal', 'fecha'] },
-  { titulo: 'Asignación',            campos: ['responsable', 'estado'] },
+  { titulo: 'Asignación',            campos: ['responsable', 'estado', 'comentario'] },
 ]
 
 const FILTROS = [
